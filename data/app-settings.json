@@ -1,0 +1,346 @@
+{
+  "autoCalculate": true,
+  "tournamentLogo": null,
+  "engineOverlayPrefs": null,
+  "themedOverlayPrefs": {
+    "aliveStyle": "bar",
+    "aliveLayout": "line",
+    "aliveCustomAlive": null,
+    "aliveCustomDead": null
+  },
+  "themeColorOverrides": {
+    "minimal": {
+      "broadcast": {
+        "legendBg": "#000000",
+        "panelBgBottom": "#000000",
+        "headerBg": "#c09316",
+        "textDim": "#aca5a5",
+        "textColor": "#ffffff",
+        "rankTabBg": "#c09316",
+        "panelBgTop": "#2b2b2b",
+        "rowDividerBg": "#c09316",
+        "knockedColor": "#908989",
+        "statusAlive": "#03b579"
+      },
+      "typography": {
+        "fontFamily": "'Orbitron', sans-serif",
+        "numbersFontFamily": "'Oswald', sans-serif"
+      },
+      "elimination": {
+        "panelBg": "#e9b21c",
+        "rankText": "#ffffff",
+        "statsBg": "#ffffff",
+        "statsText": "#0a0a0a",
+        "elimBg": "#f2b202",
+        "elimText": "#ffffff",
+        "nameTagBg": "#17a173",
+        "nameTagText": "#ffffff",
+        "bannerLayout": "broadcast"
+      },
+      "wwcdStrip": {
+        "footerBg": "#ffffff",
+        "pctTextColor": "#000000",
+        "teamTagBg": "#ffffff",
+        "footerText": "#050505",
+        "teamTagText": "#000000",
+        "dividerColor": "#000000",
+        "barFilled": "#ffffff",
+        "barDead": "#dfd8d8",
+        "accentLine": "#ffffff",
+        "panelBg": "#e5ab0b"
+      }
+    },
+    "neon": {
+      "typography": {
+        "fontFamily": "'Teko', sans-serif"
+      }
+    },
+    "cyberpunk": {
+      "elimination": {
+        "rankBadgeText": "#fcee09",
+        "logoRingColor": "#fcee09",
+        "rankText": "#00c8c8",
+        "elimBg": "#ff3333",
+        "elimText": "#ffffff",
+        "accentLine": "#fcee09",
+        "logoPanelBg": "#1c1c1c",
+        "logoBorder": "#00c8c8",
+        "titleBg": "#ececf2",
+        "titleText": "#1a1a1a",
+        "statsBg": "#085858",
+        "statsText": "#ffffff",
+        "teamText": "#ffffff",
+        "killIconColor": "#ffffff",
+        "rankPanelBg": "#1a3fd4",
+        "statNumColor": "#ffe600",
+        "statLabelColor": "#ffffff",
+        "logoFallbackBg": "#2a3048",
+        "logoFallbackText": "#ffffff",
+        "borderColor": "#00f0ff",
+        "panelBg": "#0d4a4f",
+        "nameTagBg": "#8b4789",
+        "nameTagText": "#ffffff",
+        "animation": "slideLeft",
+        "bannerLayout": "minimalBroadcast",
+        "layout": "minimalBroadcast"
+      }
+    },
+    "cleanBroadcast": {
+      "broadcast": {
+        "headerBg": "#8000ff",
+        "headerText": "#ffffff",
+        "leftText": "#000000",
+        "statsBg": "#6900d1",
+        "leftRowColor": "#ffffff",
+        "splitBorder": "#ffffff",
+        "leftRowHot": "#000000",
+        "statsText": "#f0dfa3",
+        "knockedColor": "#ff2e2e",
+        "finColor": "#d1b3b3",
+        "rowBorder": "#ded7c0",
+        "logoBoxBorder": "#ffffff",
+        "logoBoxBg": "#ffffff",
+        "statusDead": "#ababab",
+        "ptsColor": "#ffffff",
+        "leftRowAccent": "#ffffff",
+        "leftRowB": "#000000",
+        "colSeparator": "#ffffff",
+        "legendBg": "#000000"
+      },
+      "typography": {
+        "fontFamily": "'Orbitron', sans-serif",
+        "numbersFontFamily": "'Oswald', sans-serif"
+      },
+      "elimination": {
+        "panelBg": "#6900cc",
+        "rankText": "#fef6f6",
+        "statsBg": "#ffffff",
+        "statsText": "#0a0a0a",
+        "elimBg": "#6c00d1",
+        "elimText": "#ffffff",
+        "nameTagBg": "#f0d09e",
+        "nameTagText": "#000000",
+        "bannerLayout": "broadcast"
+      },
+      "wwcdStrip": {
+        "footerText": "#ffffff",
+        "dividerColor": "#ffffff",
+        "barFilled": "#ffffff",
+        "footerBg": "#6c00d1",
+        "teamTagBg": "#6c00d1",
+        "pctTextColor": "#fffafa",
+        "teamTagText": "#ffffff"
+      }
+    },
+    "esports": {
+      "colors": {
+        "primary": "#ff0015"
+      },
+      "alive": {
+        "color": "#fa0015"
+      }
+    },
+    "pubgTournament": {
+      "colors": {
+        "gold": "#ffffff",
+        "secondary": "#473e3e",
+        "primary": "#e2a108",
+        "accent": "#696354",
+        "textMuted": "#e2a108"
+      },
+      "alive": {
+        "color": "#ffffff"
+      },
+      "row": {
+        "bgA": "#e2a108",
+        "bgB": "#d29104"
+      }
+    },
+    "streamerStyle": {
+      "colors": {
+        "primary": "#8e1a1a",
+        "accent": "#8e1a1a",
+        "gold": "#fafafa",
+        "secondary": "#000000"
+      },
+      "alive": {
+        "color": "#ffc561"
+      },
+      "row": {
+        "bgA": "#8a1e1e",
+        "bgB": "#782121"
+      },
+      "typography": {
+        "fontFamily": "'Oswald', sans-serif",
+        "numbersFontFamily": "'Oswald', sans-serif"
+      },
+      "elimination": {
+        "panelBg": "#a52c2c",
+        "rankText": "#ffffff",
+        "statsBg": "#ffffff",
+        "statsText": "#000000",
+        "elimBg": "#782121",
+        "elimText": "#ffffff",
+        "nameTagBg": "#b79024",
+        "nameTagText": "#ffffff",
+        "bannerLayout": "broadcast",
+        "layout": "broadcast"
+      }
+    },
+    "premiumGold": {
+      "broadcast": {
+        "headerBg": "#ffffff",
+        "statsBg": "#3c0b0b",
+        "rowHighlight": "#7087a9",
+        "legendBg": "#5e5e5e",
+        "knockedColor": "#bf3608",
+        "statusDead": "#656b76",
+        "statsBgAlt": "#3c0b0b"
+      },
+      "typography": {
+        "fontFamily": "'Oswald', sans-serif",
+        "numbersFontFamily": "'Oswald', sans-serif"
+      },
+      "elimination": {
+        "panelBg": "#561010",
+        "rankText": "#ffffff",
+        "statsBg": "#ffffff",
+        "statsText": "#0a0a0a",
+        "elimBg": "#630808",
+        "elimText": "#ffffff",
+        "nameTagBg": "#b98d50",
+        "nameTagText": "#ffffff",
+        "bannerLayout": "broadcast"
+      },
+      "wwcdStrip": {
+        "footerBg": "#610f0f",
+        "teamTagBg": "#610f0f",
+        "barFilled": "#f7f7f7"
+      }
+    }
+  },
+  "eliminationBannerLayouts": {
+    "cyberpunk": "minimalBroadcast",
+    "minimal": "broadcast",
+    "cleanBroadcast": "broadcast",
+    "streamerStyle": "broadcast",
+    "premiumGold": "broadcast"
+  },
+  "overallStandingsBg": null,
+  "obsSharedTriplePng": "/uploads/obs-shared-triple/obs-slot-1779702640974.png",
+  "obsSharedTripleColumns": "gold4",
+  "obsTripleFpMetric": "finishes",
+  "wwcdCharacterArts": [
+    null,
+    null,
+    null,
+    null
+  ],
+  "googleIntegration": {
+    "enabled": false,
+    "driveFolderId": "",
+    "registrationSpreadsheetId": "",
+    "registrationRange": "Form Responses 1!A:Z",
+    "syncIntervalMs": 120000,
+    "autoUpload": true,
+    "lastExportAt": null,
+    "lastSheetsSyncAt": null,
+    "lastDriveSyncAt": null,
+    "importedDriveFileIds": [],
+    "lastError": null
+  },
+  "activeTheme": "cleanBroadcast",
+  "sideOverlayPrefs": {
+    "groupLabel": "GROUP A",
+    "useLiveMatchNumber": true,
+    "matchNumberManual": 4,
+    "useLiveMapName": true,
+    "mapNameManual": "",
+    "mapOrdinal": null,
+    "logoPanelBg": "#f7931e",
+    "topBarBg": "#ffffff",
+    "topBarText": "#151515",
+    "mapAreaBgStart": "#0f5f5f",
+    "mapAreaBgEnd": "#073030",
+    "mapNameColor": "#ffffff",
+    "sparkleColor": "#e63946",
+    "showSparkle": true,
+    "bannerScale": 1
+  },
+  "wwcdStripColorMode": "theme",
+  "wwcdStripColors": {
+    "footerBg": "#3237d2",
+    "footerText": "#efeff1",
+    "barFilled": "#ffce1f",
+    "barDead": "#26262c",
+    "barsBg": "#214278",
+    "logoBoxBg": "#0e0e10",
+    "initialsColor": "#fafafa",
+    "broadcastLayout": true
+  },
+  "eliminationBannerColorMode": "theme",
+  "eliminationBannerColors": {
+    "primary": "#eb0000",
+    "accent": "#00ffff",
+    "gold": "#fff0f0",
+    "secondary": "#000000",
+    "textMuted": "#ffffff",
+    "elimBg": "#eb0000",
+    "elimText": "#ffffff",
+    "broadcastLayout": true,
+    "animation": "slideLeft"
+  },
+  "obsBgmiLayerPack": {
+    "layers": {
+      "main_ranking_png": {
+        "id": "main_ranking_png",
+        "leftPct": 69,
+        "topPct": 7,
+        "widthPct": 29,
+        "heightPct": 86,
+        "scalePct": 100,
+        "zIndex": 12,
+        "visible": true,
+        "path": "/uploads/obs-bgmi-layered/main_ranking_png-1779764063915.png"
+      },
+      "eliminator_png": {
+        "id": "eliminator_png",
+        "leftPct": 2,
+        "topPct": 8,
+        "widthPct": 34,
+        "heightPct": 22,
+        "scalePct": 100,
+        "zIndex": 50,
+        "visible": true,
+        "path": "/uploads/obs-bgmi-layered/eliminator_png-1779757579871.png"
+      },
+      "top_four_alive_png": {
+        "id": "top_four_alive_png",
+        "leftPct": 2,
+        "topPct": 68,
+        "widthPct": 42,
+        "heightPct": 18,
+        "scalePct": 100,
+        "zIndex": 40,
+        "visible": true,
+        "path": null
+      }
+    },
+    "dataPanel": {
+      "visible": true,
+      "topPct": 10,
+      "leftPct": 71.6,
+      "widthPct": 26.5,
+      "heightPct": 70,
+      "rowCap": 16,
+      "fpMetric": "points",
+      "showAliveDots": true,
+      "accent": "#22c55e",
+      "chrome": "minimal",
+      "dataAnchor": "contain",
+      "metricLayout": "split",
+      "showRankPill": true
+    }
+  },
+  "customOverlayThemes": {}
+}

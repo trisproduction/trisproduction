@@ -1,0 +1,29 @@
+{
+  "groups": [
+    {
+      "id": "grp-1790060809749",
+      "name": "GROUP A",
+      "letter": "A",
+      "teams": [],
+      "createdAt": 1790060809749
+    },
+    {
+      "id": "grp-1790060813357",
+      "name": "GROUP B",
+      "letter": "B",
+      "teams": [],
+      "createdAt": 1790060813357
+    },
+    {
+      "id": "grp-1790060814309",
+      "name": "GROUP C",
+      "letter": "C",
+      "teams": [],
+      "createdAt": 1790060814309
+    }
+  ],
+  "matches": [],
+  "allowSameGroup": true,
+  "nextMatchSeq": 1,
+  "standingsOverrides": {}
+}

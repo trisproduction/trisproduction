@@ -1,0 +1,1091 @@
+{
+  "teams": {
+    "1": {
+      "teamName": "HHDS",
+      "logo": null,
+      "color": "#36684A"
+    },
+    "2": {
+      "teamName": "STIFFLER",
+      "logo": "/uploads/production/team-2-1789804581311.jpeg",
+      "color": "#B40404"
+    },
+    "3": {
+      "teamName": "SIKARLA",
+      "logo": "/uploads/production/team-3-1789814817142.jpeg",
+      "color": "#E66700"
+    },
+    "5": {
+      "teamName": "EE",
+      "logo": null,
+      "color": "#BF7836"
+    },
+    "7": {
+      "teamName": "CC",
+      "logo": null,
+      "color": "#00FF66"
+    },
+    "8": {
+      "teamName": "SD",
+      "logo": "/uploads/production/team-8-1789807994615.jpeg",
+      "color": "#00FF66"
+    },
+    "9": {
+      "teamName": "CG",
+      "logo": null,
+      "color": "#285C3D"
+    },
+    "10": {
+      "teamName": "CCCC",
+      "logo": "/uploads/production/team-10-1789813388114.jpeg",
+      "color": "#00FF66"
+    },
+    "11": {
+      "teamName": "TAMILASA",
+      "logo": "/uploads/production/team-11-1789813936174.jpeg",
+      "color": "#6B6B6B"
+    },
+    "12": {
+      "teamName": "FF",
+      "logo": "/uploads/production/team-12-1789806523527.jpeg",
+      "color": "#00FF66"
+    },
+    "13": {
+      "teamName": "FW",
+      "logo": null,
+      "color": "#526B5C"
+    },
+    "14": {
+      "teamName": "VARMA",
+      "logo": "/uploads/production/team-14-1789804654571.jpeg",
+      "color": "#E7AD0D"
+    },
+    "15": {
+      "teamName": "CGF",
+      "logo": null,
+      "color": "#00FF66"
+    },
+    "16": {
+      "teamName": "STIFFLER BROS",
+      "logo": "/uploads/production/team-16-1789804584608.jpeg",
+      "color": "#B4047C"
+    }
+  },
+  "active": {
+    "detected": null,
+    "confirmed": null,
+    "teamName": "",
+    "logo": null,
+    "color": "#00FF66",
+    "confidence": "none",
+    "updatedAt": null,
+    "fps": null,
+    "processMs": null,
+    "source": ""
+  },
+  "confirmCount": 1,
+  "logs": [
+    {
+      "at": "2026-09-19T13:47:29.508Z",
+      "stamp": "19:17:29",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:47:34.131Z",
+      "stamp": "19:17:34",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:47:48.247Z",
+      "stamp": "19:17:48",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:47:52.844Z",
+      "stamp": "19:17:52",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:47:57.513Z",
+      "stamp": "19:17:57",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:48:02.851Z",
+      "stamp": "19:18:02",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:48:07.450Z",
+      "stamp": "19:18:07",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:48:11.976Z",
+      "stamp": "19:18:11",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:48:16.528Z",
+      "stamp": "19:18:16",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:48:20.979Z",
+      "stamp": "19:18:20",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:48:25.450Z",
+      "stamp": "19:18:25",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:48:30.090Z",
+      "stamp": "19:18:30",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:48:34.693Z",
+      "stamp": "19:18:34",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:48:39.323Z",
+      "stamp": "19:18:39",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:48:53.509Z",
+      "stamp": "19:18:53",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:48:58.481Z",
+      "stamp": "19:18:58",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:49:12.977Z",
+      "stamp": "19:19:12",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:49:17.659Z",
+      "stamp": "19:19:17",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:49:22.463Z",
+      "stamp": "19:19:22",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:49:27.252Z",
+      "stamp": "19:19:27",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:49:32.038Z",
+      "stamp": "19:19:32",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:49:36.904Z",
+      "stamp": "19:19:36",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:49:41.553Z",
+      "stamp": "19:19:41",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:49:46.071Z",
+      "stamp": "19:19:46",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:49:50.990Z",
+      "stamp": "19:19:50",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:49:56.086Z",
+      "stamp": "19:19:56",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:50:00.851Z",
+      "stamp": "19:20:00",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:50:05.688Z",
+      "stamp": "19:20:05",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:50:10.468Z",
+      "stamp": "19:20:10",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:50:25.206Z",
+      "stamp": "19:20:25",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:50:29.999Z",
+      "stamp": "19:20:29",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:50:34.812Z",
+      "stamp": "19:20:34",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:50:39.629Z",
+      "stamp": "19:20:39",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:51:06.249Z",
+      "stamp": "19:21:06",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:51:10.914Z",
+      "stamp": "19:21:10",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:51:15.339Z",
+      "stamp": "19:21:15",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:51:19.873Z",
+      "stamp": "19:21:19",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:51:24.388Z",
+      "stamp": "19:21:24",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:51:28.859Z",
+      "stamp": "19:21:28",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:51:33.327Z",
+      "stamp": "19:21:33",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:51:37.830Z",
+      "stamp": "19:21:37",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:51:42.361Z",
+      "stamp": "19:21:42",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:51:46.972Z",
+      "stamp": "19:21:46",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:51:51.694Z",
+      "stamp": "19:21:51",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:51:56.247Z",
+      "stamp": "19:21:56",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:52:00.840Z",
+      "stamp": "19:22:00",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:52:05.434Z",
+      "stamp": "19:22:05",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:52:10.513Z",
+      "stamp": "19:22:10",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:52:25.381Z",
+      "stamp": "19:22:25",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:52:30.744Z",
+      "stamp": "19:22:30",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:52:36.442Z",
+      "stamp": "19:22:36",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:52:41.986Z",
+      "stamp": "19:22:41",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:52:58.386Z",
+      "stamp": "19:22:58",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:53:14.202Z",
+      "stamp": "19:23:14",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:53:19.312Z",
+      "stamp": "19:23:19",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:53:24.720Z",
+      "stamp": "19:23:24",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:53:29.560Z",
+      "stamp": "19:23:29",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:53:34.294Z",
+      "stamp": "19:23:34",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:53:48.990Z",
+      "stamp": "19:23:48",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:53:53.710Z",
+      "stamp": "19:23:53",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:53:58.534Z",
+      "stamp": "19:23:58",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:54:03.278Z",
+      "stamp": "19:24:03",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T13:55:09.620Z",
+      "stamp": "19:25:09",
+      "message": "Detected: 2"
+    },
+    {
+      "at": "2026-09-19T13:55:40.794Z",
+      "stamp": "19:25:40",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T13:59:58.056Z",
+      "stamp": "19:29:58",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:07:44.918Z",
+      "stamp": "19:37:44",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:07:44.918Z",
+      "stamp": "19:37:44",
+      "message": "Confirmed: 7"
+    },
+    {
+      "at": "2026-09-19T14:07:44.918Z",
+      "stamp": "19:37:44",
+      "message": "Team: CC"
+    },
+    {
+      "at": "2026-09-19T14:07:44.918Z",
+      "stamp": "19:37:44",
+      "message": "Overlay updated"
+    },
+    {
+      "at": "2026-09-19T14:08:19.909Z",
+      "stamp": "19:38:19",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:11:35.136Z",
+      "stamp": "19:41:35",
+      "message": "Detected: 8"
+    },
+    {
+      "at": "2026-09-19T14:11:40.214Z",
+      "stamp": "19:41:40",
+      "message": "Detected: 8"
+    },
+    {
+      "at": "2026-09-19T14:13:32.334Z",
+      "stamp": "19:43:32",
+      "message": "Detected: 2"
+    },
+    {
+      "at": "2026-09-19T14:13:37.476Z",
+      "stamp": "19:43:37",
+      "message": "Detected: 2"
+    },
+    {
+      "at": "2026-09-19T14:14:01.131Z",
+      "stamp": "19:44:01",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:14:06.907Z",
+      "stamp": "19:44:06",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:14:12.244Z",
+      "stamp": "19:44:12",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:14:12.244Z",
+      "stamp": "19:44:12",
+      "message": "Confirmed: 7"
+    },
+    {
+      "at": "2026-09-19T14:14:12.244Z",
+      "stamp": "19:44:12",
+      "message": "Team: CC"
+    },
+    {
+      "at": "2026-09-19T14:14:12.244Z",
+      "stamp": "19:44:12",
+      "message": "Overlay updated"
+    },
+    {
+      "at": "2026-09-19T14:14:17.630Z",
+      "stamp": "19:44:17",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:14:23.319Z",
+      "stamp": "19:44:23",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:18:30.724Z",
+      "stamp": "19:48:30",
+      "message": "Detected: 4"
+    },
+    {
+      "at": "2026-09-19T14:19:11.596Z",
+      "stamp": "19:49:11",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:21:49.697Z",
+      "stamp": "19:51:49",
+      "message": "Detected: 4"
+    },
+    {
+      "at": "2026-09-19T14:22:32.742Z",
+      "stamp": "19:52:32",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:22:38.367Z",
+      "stamp": "19:52:38",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:27:14.965Z",
+      "stamp": "19:57:14",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:27:14.965Z",
+      "stamp": "19:57:14",
+      "message": "Confirmed: 7"
+    },
+    {
+      "at": "2026-09-19T14:27:14.965Z",
+      "stamp": "19:57:14",
+      "message": "Team: CC"
+    },
+    {
+      "at": "2026-09-19T14:27:14.965Z",
+      "stamp": "19:57:14",
+      "message": "Overlay updated"
+    },
+    {
+      "at": "2026-09-19T14:27:30.841Z",
+      "stamp": "19:57:30",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:28:54.275Z",
+      "stamp": "19:58:54",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:29:51.964Z",
+      "stamp": "19:59:51",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:30:05.917Z",
+      "stamp": "20:00:05",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:32:03.884Z",
+      "stamp": "20:02:03",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:32:18.927Z",
+      "stamp": "20:02:18",
+      "message": "Detected: 4"
+    },
+    {
+      "at": "2026-09-19T14:32:55.238Z",
+      "stamp": "20:02:55",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:33:00.499Z",
+      "stamp": "20:03:00",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:33:46.067Z",
+      "stamp": "20:03:46",
+      "message": "Detected: 2"
+    },
+    {
+      "at": "2026-09-19T14:35:02.482Z",
+      "stamp": "20:05:02",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:35:30.340Z",
+      "stamp": "20:05:30",
+      "message": "Detected: 2"
+    },
+    {
+      "at": "2026-09-19T14:39:20.646Z",
+      "stamp": "20:09:20",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:42:43.329Z",
+      "stamp": "20:12:43",
+      "message": "Detected: 8"
+    },
+    {
+      "at": "2026-09-19T14:45:49.182Z",
+      "stamp": "20:15:49",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:45:54.684Z",
+      "stamp": "20:15:54",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:46:00.663Z",
+      "stamp": "20:16:00",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:46:00.663Z",
+      "stamp": "20:16:00",
+      "message": "Confirmed: 7"
+    },
+    {
+      "at": "2026-09-19T14:46:00.663Z",
+      "stamp": "20:16:00",
+      "message": "Team: CC"
+    },
+    {
+      "at": "2026-09-19T14:46:00.663Z",
+      "stamp": "20:16:00",
+      "message": "Overlay updated"
+    },
+    {
+      "at": "2026-09-19T14:46:06.484Z",
+      "stamp": "20:16:06",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:46:12.339Z",
+      "stamp": "20:16:12",
+      "message": "Detected: 5"
+    },
+    {
+      "at": "2026-09-19T14:47:04.903Z",
+      "stamp": "20:17:04",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T14:52:12.285Z",
+      "stamp": "20:22:12",
+      "message": "Detected: 4"
+    },
+    {
+      "at": "2026-09-19T14:55:44.926Z",
+      "stamp": "20:25:44",
+      "message": "Detected: 4"
+    },
+    {
+      "at": "2026-09-19T14:57:09.673Z",
+      "stamp": "20:27:09",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:01:32.772Z",
+      "stamp": "20:31:32",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:01:36.984Z",
+      "stamp": "20:31:36",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:01:36.984Z",
+      "stamp": "20:31:36",
+      "message": "Confirmed: 7"
+    },
+    {
+      "at": "2026-09-19T15:01:36.984Z",
+      "stamp": "20:31:36",
+      "message": "Team: CC"
+    },
+    {
+      "at": "2026-09-19T15:01:36.984Z",
+      "stamp": "20:31:36",
+      "message": "Overlay updated"
+    },
+    {
+      "at": "2026-09-19T15:01:41.658Z",
+      "stamp": "20:31:41",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:02:42.801Z",
+      "stamp": "20:32:42",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:02:48.119Z",
+      "stamp": "20:32:48",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:02:53.944Z",
+      "stamp": "20:32:53",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:03:20.233Z",
+      "stamp": "20:33:20",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:04:07.711Z",
+      "stamp": "20:34:07",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:06:35.393Z",
+      "stamp": "20:36:35",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:11:24.907Z",
+      "stamp": "20:41:24",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:12:05.089Z",
+      "stamp": "20:42:05",
+      "message": "Detected: 4"
+    },
+    {
+      "at": "2026-09-19T15:12:55.286Z",
+      "stamp": "20:42:55",
+      "message": "Detected: 4"
+    },
+    {
+      "at": "2026-09-19T15:17:42.776Z",
+      "stamp": "20:47:42",
+      "message": "Detected: 4"
+    },
+    {
+      "at": "2026-09-19T15:17:42.776Z",
+      "stamp": "20:47:42",
+      "message": "Confirmed: 4"
+    },
+    {
+      "at": "2026-09-19T15:17:42.776Z",
+      "stamp": "20:47:42",
+      "message": "No mapping for slot 4 — add team in admin"
+    },
+    {
+      "at": "2026-09-19T15:19:45.884Z",
+      "stamp": "20:49:45",
+      "message": "Detected: 3"
+    },
+    {
+      "at": "2026-09-19T15:23:54.012Z",
+      "stamp": "20:53:54",
+      "message": "Detected: 3"
+    },
+    {
+      "at": "2026-09-19T15:28:49.328Z",
+      "stamp": "20:58:49",
+      "message": "Detected: 3"
+    },
+    {
+      "at": "2026-09-19T15:28:49.328Z",
+      "stamp": "20:58:49",
+      "message": "Confirmed: 3"
+    },
+    {
+      "at": "2026-09-19T15:28:49.328Z",
+      "stamp": "20:58:49",
+      "message": "Team: SIKARLA"
+    },
+    {
+      "at": "2026-09-19T15:28:49.328Z",
+      "stamp": "20:58:49",
+      "message": "Overlay updated"
+    },
+    {
+      "at": "2026-09-19T15:31:36.929Z",
+      "stamp": "21:01:36",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:31:42.620Z",
+      "stamp": "21:01:42",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:34:36.589Z",
+      "stamp": "21:04:36",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:34:36.589Z",
+      "stamp": "21:04:36",
+      "message": "Confirmed: 7"
+    },
+    {
+      "at": "2026-09-19T15:34:36.589Z",
+      "stamp": "21:04:36",
+      "message": "Team: CC"
+    },
+    {
+      "at": "2026-09-19T15:34:36.589Z",
+      "stamp": "21:04:36",
+      "message": "Overlay updated"
+    },
+    {
+      "at": "2026-09-19T15:34:41.202Z",
+      "stamp": "21:04:41",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:34:46.135Z",
+      "stamp": "21:04:46",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:35:59.335Z",
+      "stamp": "21:05:59",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:36:13.617Z",
+      "stamp": "21:06:13",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:38:06.230Z",
+      "stamp": "21:08:06",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:40:09.255Z",
+      "stamp": "21:10:09",
+      "message": "Detected: 2"
+    },
+    {
+      "at": "2026-09-19T15:40:14.303Z",
+      "stamp": "21:10:14",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:47:04.133Z",
+      "stamp": "21:17:04",
+      "message": "Detected: 2"
+    },
+    {
+      "at": "2026-09-19T15:47:15.685Z",
+      "stamp": "21:17:15",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:47:55.252Z",
+      "stamp": "21:17:55",
+      "message": "Detected: 2"
+    },
+    {
+      "at": "2026-09-19T15:48:23.952Z",
+      "stamp": "21:18:23",
+      "message": "Detected: 3"
+    },
+    {
+      "at": "2026-09-19T15:48:58.742Z",
+      "stamp": "21:18:58",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T15:49:04.449Z",
+      "stamp": "21:19:04",
+      "message": "Detected: 23"
+    },
+    {
+      "at": "2026-09-19T15:50:01.946Z",
+      "stamp": "21:20:01",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:51:17.765Z",
+      "stamp": "21:21:17",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T15:51:50.776Z",
+      "stamp": "21:21:50",
+      "message": "Detected: 3"
+    },
+    {
+      "at": "2026-09-19T15:57:24.582Z",
+      "stamp": "21:27:24",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T16:01:23.357Z",
+      "stamp": "21:31:23",
+      "message": "Detected: 4"
+    },
+    {
+      "at": "2026-09-19T16:04:54.475Z",
+      "stamp": "21:34:54",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T16:08:42.956Z",
+      "stamp": "21:38:42",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T16:08:47.674Z",
+      "stamp": "21:38:47",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T16:08:47.677Z",
+      "stamp": "21:38:47",
+      "message": "Confirmed: 7"
+    },
+    {
+      "at": "2026-09-19T16:08:47.677Z",
+      "stamp": "21:38:47",
+      "message": "Team: CC"
+    },
+    {
+      "at": "2026-09-19T16:08:47.677Z",
+      "stamp": "21:38:47",
+      "message": "Overlay updated"
+    },
+    {
+      "at": "2026-09-19T16:10:11.355Z",
+      "stamp": "21:40:11",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T16:10:44.580Z",
+      "stamp": "21:40:44",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T16:10:59.200Z",
+      "stamp": "21:40:59",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T16:12:57.770Z",
+      "stamp": "21:42:57",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T16:14:21.972Z",
+      "stamp": "21:44:21",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T16:17:46.831Z",
+      "stamp": "21:47:46",
+      "message": "Detected: 2"
+    },
+    {
+      "at": "2026-09-19T16:19:53.067Z",
+      "stamp": "21:49:53",
+      "message": "Detected: 3"
+    },
+    {
+      "at": "2026-09-19T16:23:10.662Z",
+      "stamp": "21:53:10",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T16:25:37.714Z",
+      "stamp": "21:55:37",
+      "message": "Detected: 3"
+    },
+    {
+      "at": "2026-09-19T16:39:45.526Z",
+      "stamp": "22:09:45",
+      "message": "Detected: 4"
+    },
+    {
+      "at": "2026-09-19T17:26:50.752Z",
+      "stamp": "22:56:50",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T17:27:23.819Z",
+      "stamp": "22:57:23",
+      "message": "Detected: 7"
+    },
+    {
+      "at": "2026-09-19T17:27:34.520Z",
+      "stamp": "22:57:34",
+      "message": "Detected: 1"
+    },
+    {
+      "at": "2026-09-19T17:28:27.238Z",
+      "stamp": "22:58:27",
+      "message": "OCR worker start requested"
+    },
+    {
+      "at": "2026-09-19T17:29:20.578Z",
+      "stamp": "22:59:20",
+      "message": "OCR worker start requested"
+    },
+    {
+      "at": "2026-09-19T17:30:42.131Z",
+      "stamp": "23:00:42",
+      "message": "OCR worker start requested"
+    },
+    {
+      "at": "2026-09-19T17:31:35.728Z",
+      "stamp": "23:01:35",
+      "message": "Mapping removed: #1"
+    },
+    {
+      "at": "2026-09-19T17:31:46.440Z",
+      "stamp": "23:01:46",
+      "message": "Mapping saved: #1 HHDS"
+    },
+    {
+      "at": "2026-09-19T17:32:03.482Z",
+      "stamp": "23:02:03",
+      "message": "OCR worker start requested"
+    },
+    {
+      "at": "2026-09-19T17:33:25.565Z",
+      "stamp": "23:03:25",
+      "message": "OCR worker start requested"
+    },
+    {
+      "at": "2026-09-19T17:33:44.707Z",
+      "stamp": "23:03:44",
+      "message": "Mapping saved: #1 HHDS"
+    },
+    {
+      "at": "2026-09-19T17:34:04.680Z",
+      "stamp": "23:04:04",
+      "message": "OCR worker start requested"
+    },
+    {
+      "at": "2026-09-19T17:34:18.533Z",
+      "stamp": "23:04:18",
+      "message": "Manual override: 1"
+    },
+    {
+      "at": "2026-09-19T17:35:57.872Z",
+      "stamp": "23:05:57",
+      "message": "OCR worker start requested"
+    },
+    {
+      "at": "2026-09-19T17:37:55.822Z",
+      "stamp": "23:07:55",
+      "message": "OCR worker start requested"
+    },
+    {
+      "at": "2026-09-19T17:38:09.238Z",
+      "stamp": "23:08:09",
+      "message": "OCR worker start requested"
+    },
+    {
+      "at": "2026-09-19T17:39:14.635Z",
+      "stamp": "23:09:14",
+      "message": "OCR worker start requested"
+    },
+    {
+      "at": "2026-09-19T17:39:26.460Z",
+      "stamp": "23:09:26",
+      "message": "OCR worker start requested"
+    },
+    {
+      "at": "2026-09-19T17:39:58.957Z",
+      "stamp": "23:09:58",
+      "message": "Active production cleared"
+    },
+    {
+      "at": "2026-09-19T17:40:18.119Z",
+      "stamp": "23:10:18",
+      "message": "OCR worker start requested"
+    }
+  ],
+  "ocrConnected": false,
+  "ocrLastSeenAt": 1789838901908
+}
