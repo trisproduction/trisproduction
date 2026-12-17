@@ -1,0 +1,46 @@
+{
+  "name": "bgmi-overlay-server",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node index.js",
+    "backend": "node scripts/start-backend.js",
+    "start:fresh": "node scripts/kill-port-listeners.mjs 3001 && node index.js",
+    "start:backend": "node scripts/kill-port-listeners.mjs 3001 && node scripts/start-backend.js",
+    "server": "node index.js",
+    "client": "cd client && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build",
+    "dev:api": "node scripts/start-backend.js",
+    "dev:vite": "cd client && npm run dev",
+    "dev": "node scripts/run-dev.js",
+    "0000": "node scripts/run-dev.js -- --host 0.0.0.0",
+    "build": "cd client && npm run build",
+    "preview": "cd client && npm run preview",
+    "wwcd:chars": "node scripts/build-wwcd-characters.mjs",
+    "wwcd:clean": "node scripts/clean-wwcd-bg.mjs",
+    "wwcd:chars:strip": "node scripts/extract-wwcd-chars-from-strip.mjs",
+    "wwcd:chars:white": "node scripts/extract-wwcd-chars-white.mjs",
+    "start:app": "npm run build:client && node index.js",
+    "db:up": "docker compose up -d",
+    "ocr:install": "pip install -r production-ocr/requirements.txt",
+    "ocr:pick-roi": "python production-ocr/pick_roi.py",
+    "ocr:test": "python production-ocr/test_ocr.py",
+    "ocr:start": "python production-ocr/ocr_worker.py"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1",
+    "googleapis": "^140.0.1",
+    "multer": "^2.1.1",
+    "react-router-dom": "^7.15.0",
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "sharp": "^0.34.5"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "serverUrl": "http://127.0.0.1:3001",
+  "captureMode": "window",
+  "windowTitle": "OBS",
+  "monitorIndex": 0,
+  "cameraIndex": 0,
+  "roiRelative": true,
+  "autoFindBadge": false,
+  "maxTeamNumber": 25,
+  "obsPreview": {
+    "leftPct": 0.21,
+    "topPct": 0.03,
+    "widthPct": 0.56,
+    "heightPct": 0.62
+  },
+  "overlayExclude": {
+    "leftPct": 0,
+    "widthPct": 0.34,
+    "heightPct": 0.3
+  },
+  "roi": {
+    "left": 779,
+    "top": 526,
+    "width": 36,
+    "height": 41
+  },
+  "pollIntervalMs": 120,
+  "confirmReads": 1,
+  "tesseractPath": "",
+  "minConfidence": 0.35,
+  "roiCalibrated": true
+}
